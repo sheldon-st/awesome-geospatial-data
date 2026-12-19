@@ -62,6 +62,7 @@ Population grids, census geography and socioeconomic statistics with geographic 
 
 - [CDC PLACES](https://data.cdc.gov/d/cwsq-ngmh) - Model-based estimates of chronic disease, risk behaviors and health outcomes for U.S. counties, places, census tracts and ZIP code areas. (`USA` `API` `Download` `CSV` `JSON` `GeoJSON` `Public domain`)
 - [Global Human Settlement Layer (GHSL)](https://human-settlement.emergency.copernicus.eu/datasets.php) - Global grids of population, built-up surface, building height and settlement type from 1975 to 2030. (`Global` `Download` `GeoTIFF` `EU reuse with acknowledgment`)
+- [Japan Tea-Growing Regions Geo Data](https://github.com/carrabre/japan-tea-regions-geo-data) - Verified RFC 7946 GeoJSON, CSV, JSON, and 14-row harvest calendar mapping Japan's 19 tea-growing prefectures from MAFF Crop Statistics. (`JPN` `Download` `GeoJSON` `CSV` `JSON` `PNG` `CC BY 4.0`)
 - [U.S. Census Data API](https://www.census.gov/data/developers.html) - American Community Survey, decennial census and economic statistics for U.S. geographies, from states down to block groups. (`USA` `API` `JSON` `Public domain`)
 - [WorldPop](https://hub.worldpop.org/) - Gridded population estimates at 100 m and 1 km for every country, with age and sex breakdowns, from 2000 onward. (`Global` `Download` `API` `GeoTIFF` `CC BY 4.0`)
 

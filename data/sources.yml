@@ -1540,3 +1540,23 @@
   added: 2026-11-23
   last_verified: 2026-11-23
   notes: Needs a free subscription key from the DTM API portal. Covers non-sensitive aggregate figures only. Python and R client packages are named dtmapi.
+
+- id: japan-tea-regions-geo-data
+  name: Japan Tea-Growing Regions Geo Data
+  url: https://github.com/carrabre/japan-tea-regions-geo-data
+  description: Verified RFC 7946 GeoJSON, CSV, JSON, and 14-row harvest calendar mapping Japan's 19 tea-growing prefectures from MAFF Crop Statistics.
+  section: population
+  publisher: Prefectures Tea (Alex Carrabre)
+  publisher_type: community
+  coverage: [JPN]
+  access: public
+  license:
+    name: CC BY 4.0
+    url: https://github.com/carrabre/japan-tea-regions-geo-data/blob/main/LICENSE
+    status: open
+  interfaces: [Download]
+  formats: [GeoJSON, CSV, JSON, PNG]
+  realtime: false
+  update_frequency: annual (MAFF Crop Statistics)
+  added: 2026-12-19
+  last_verified: 2026-12-19
